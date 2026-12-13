@@ -3,4 +3,4 @@
 
 **💻 Languages & Technologies :**
 
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,vscode,linux)](https://skillicons.dev)
