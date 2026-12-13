@@ -3,4 +3,4 @@
 
 <h3>💻 Languages & Technologies :</h3>
 
-[![My Skills](https://skillicons.dev/icons?i=js,css,html,ps,pr,py,linux,vscode,visualstudio,powershell)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,css,html,ps,pr,py,linux,vscode,powershell)](https://skillicons.dev)
