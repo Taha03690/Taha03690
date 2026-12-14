@@ -1,5 +1,5 @@
 # I am Taha
-<h3>my name is Taha and really into coputers💾</h3>
+<h3>my name is Taha and really into computers💾</h3>
 
 <h2>💻 Languages & Technologies :</h2>
 
